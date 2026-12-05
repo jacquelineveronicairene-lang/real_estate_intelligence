@@ -1,0 +1,59 @@
+{
+  "n_clusters": 3,
+  "n_samples": 2000,
+  "overall_silhouette_score": 0.4233,
+  "davies_bouldin_index": 0.8109,
+  "calinski_harabasz_index": 1399.15,
+  "ari_kmeans_vs_hierarchical": 0.5376,
+  "per_cluster_metrics": [
+    {
+      "cluster_id": 0,
+      "segment_name": "Premium Unit Buyers",
+      "size": 850,
+      "mean_silhouette": 0.3829,
+      "min_silhouette": -0.034,
+      "pct_positive_silhouette": 98.24,
+      "share_pct": 42.5
+    },
+    {
+      "cluster_id": 1,
+      "segment_name": "Value-Oriented Standard Buyers",
+      "size": 1101,
+      "mean_silhouette": 0.4517,
+      "min_silhouette": 0.0209,
+      "pct_positive_silhouette": 100.0,
+      "share_pct": 55.05
+    },
+    {
+      "cluster_id": 2,
+      "segment_name": "High-Volume Portfolio Buyers",
+      "size": 49,
+      "mean_silhouette": 0.4883,
+      "min_silhouette": 0.0064,
+      "pct_positive_silhouette": 100.0,
+      "share_pct": 2.45
+    }
+  ],
+  "inter_centroid_distances": {
+    "Cluster 0": {
+      "Cluster 0": 0.0,
+      "Cluster 1": 2.55,
+      "Cluster 2": 5.512
+    },
+    "Cluster 1": {
+      "Cluster 0": 2.55,
+      "Cluster 1": 0.0,
+      "Cluster 2": 6.068
+    },
+    "Cluster 2": {
+      "Cluster 0": 5.512,
+      "Cluster 1": 6.068,
+      "Cluster 2": 0.0
+    }
+  },
+  "limitations": [
+    "K-Means assumes spherical, similarly sized clusters in standardized Euclidean space and can be sensitive to feature scaling.",
+    "Binary behavioral indicators (has_loan, is_investment_purpose) create discrete separation planes alongside continuous spend/area features.",
+    "The dataset spans 2024-2025 without observed rental income or post-sale resale prices, limiting supervised validation of future investment outcomes."
+  ]
+}

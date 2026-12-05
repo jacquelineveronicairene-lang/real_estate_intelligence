@@ -1,0 +1,288 @@
+{
+  "property_descriptive_stats": {
+    "sale_price_usd": {
+      "count": 10000,
+      "mean": 344374.68,
+      "std": 131563.1,
+      "min": 97402.8,
+      "q25": 232173.64,
+      "median": 330680.84,
+      "q75": 448852.58,
+      "max": 736652.27,
+      "skewness": 0.353
+    },
+    "floor_area_sqft": {
+      "count": 10000,
+      "mean": 1139.94,
+      "std": 418.37,
+      "min": 410.71,
+      "q25": 782.2,
+      "median": 1110.88,
+      "q75": 1499.0,
+      "max": 1957.16,
+      "skewness": 0.218
+    },
+    "price_per_sqft": {
+      "count": 10000,
+      "mean": 302.14,
+      "std": 30.02,
+      "min": 220.0,
+      "q25": 281.88,
+      "median": 301.44,
+      "q75": 321.68,
+      "max": 436.89,
+      "skewness": 0.128
+    }
+  },
+  "buyer_descriptive_stats": {
+    "age": {
+      "count": 2000,
+      "mean": 55.52,
+      "std": 17.35,
+      "min": 25.0,
+      "q25": 40.8,
+      "median": 56.1,
+      "q75": 69.93,
+      "max": 94.8,
+      "skewness": -0.002
+    },
+    "units_purchased": {
+      "count": 2000,
+      "mean": 3.65,
+      "std": 0.84,
+      "min": 3.0,
+      "q25": 3.0,
+      "median": 4.0,
+      "q75": 4.0,
+      "max": 13.0,
+      "skewness": 3.136
+    },
+    "total_spend_usd": {
+      "count": 2000,
+      "mean": 1260375.48,
+      "std": 347830.66,
+      "min": 463611.95,
+      "q25": 1025238.01,
+      "median": 1220893.17,
+      "q75": 1441973.88,
+      "max": 3653385.38,
+      "skewness": 1.382
+    },
+    "avg_sale_price_usd": {
+      "count": 2000,
+      "mean": 347089.96,
+      "std": 69721.82,
+      "min": 154537.32,
+      "q25": 295807.68,
+      "median": 341523.39,
+      "q75": 390843.32,
+      "max": 563423.5,
+      "skewness": 0.386
+    },
+    "avg_floor_area_sqft": {
+      "count": 2000,
+      "mean": 1147.48,
+      "std": 219.92,
+      "min": 564.01,
+      "q25": 984.95,
+      "median": 1129.18,
+      "q75": 1296.56,
+      "max": 1800.45,
+      "skewness": 0.298
+    },
+    "satisfaction_score": {
+      "count": 2000,
+      "mean": 3.03,
+      "std": 1.41,
+      "min": 1.0,
+      "q25": 2.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max": 5.0,
+      "skewness": -0.041
+    }
+  },
+  "by_unit_category": {
+    "Apartment": {
+      "sale_price_usd_count": 8547.0,
+      "sale_price_usd_mean": 341299.27,
+      "sale_price_usd_median": 327725.79,
+      "sale_price_usd_std": 129998.6,
+      "floor_area_sqft_count": 8547.0,
+      "floor_area_sqft_mean": 1137.72,
+      "floor_area_sqft_median": 1109.25,
+      "floor_area_sqft_std": 418.32,
+      "price_per_sqft_count": 8547.0,
+      "price_per_sqft_mean": 300.11,
+      "price_per_sqft_median": 299.85,
+      "price_per_sqft_std": 28.65
+    },
+    "Office": {
+      "sale_price_usd_count": 1453.0,
+      "sale_price_usd_mean": 362465.22,
+      "sale_price_usd_median": 348371.69,
+      "sale_price_usd_std": 139090.27,
+      "floor_area_sqft_count": 1453.0,
+      "floor_area_sqft_mean": 1153.0,
+      "floor_area_sqft_median": 1120.81,
+      "floor_area_sqft_std": 418.57,
+      "price_per_sqft_count": 1453.0,
+      "price_per_sqft_mean": 314.07,
+      "price_per_sqft_median": 312.38,
+      "price_per_sqft_std": 34.74
+    }
+  },
+  "by_listing_status": {
+    "Available": {
+      "sale_price_usd_count": 2695.0,
+      "sale_price_usd_mean": 342484.54,
+      "sale_price_usd_median": 329697.1,
+      "floor_area_sqft_count": 2695.0,
+      "floor_area_sqft_mean": 1136.67,
+      "floor_area_sqft_median": 1110.88,
+      "price_per_sqft_count": 2695.0,
+      "price_per_sqft_mean": 301.42,
+      "price_per_sqft_median": 300.22
+    },
+    "Sold": {
+      "sale_price_usd_count": 7305.0,
+      "sale_price_usd_mean": 345072.0,
+      "sale_price_usd_median": 330997.32,
+      "floor_area_sqft_count": 7305.0,
+      "floor_area_sqft_mean": 1141.15,
+      "floor_area_sqft_median": 1110.88,
+      "price_per_sqft_count": 7305.0,
+      "price_per_sqft_mean": 302.41,
+      "price_per_sqft_median": 301.74
+    }
+  },
+  "frequency_distributions": {
+    "unit_category": {
+      "Apartment": 8547,
+      "Office": 1453
+    },
+    "listing_status": {
+      "Sold": 7305,
+      "Available": 2695
+    },
+    "client_type": {
+      "Individual": 1897,
+      "Company": 103
+    },
+    "gender": {
+      "M": 1012,
+      "F": 988
+    },
+    "acquisition_purpose": {
+      "Home": 1385,
+      "Investment": 615
+    },
+    "loan_applied": {
+      "No": 1264,
+      "Yes": 736
+    },
+    "referral_channel": {
+      "Website": 1103,
+      "Agency": 705,
+      "Client": 192
+    },
+    "country": {
+      "USA": 1538,
+      "UK": 95,
+      "Canada": 85,
+      "Germany": 56,
+      "France": 53,
+      "Belgium": 43,
+      "Mexico": 40,
+      "Australia": 39,
+      "Russia": 36,
+      "Denmark": 15
+    },
+    "top_10_regions": {
+      "California": 633,
+      "Nevada": 143,
+      "Colorado": 118,
+      "Arizona": 108,
+      "Oregon": 96,
+      "Utah": 87,
+      "Washington": 73,
+      "Virginia": 65,
+      "Texas": 56,
+      "Florida": 50
+    }
+  },
+  "hypothesis_tests": {
+    "apartment_vs_office_price_welch_t": {
+      "apartment_mean": 341299.27,
+      "office_mean": 362465.22,
+      "t_statistic": -5.4126,
+      "p_value": 6.994472561931992e-08
+    },
+    "home_vs_investment_spend_welch_t": {
+      "home_mean_spend": 1263587.55,
+      "investment_mean_spend": 1253141.79,
+      "t_statistic": 0.5939,
+      "p_value": 0.5526730004074106
+    },
+    "floor_area_vs_sale_price_pearson": {
+      "r": 0.9603,
+      "p_value": 0.0
+    }
+  },
+  "tower_summary_top5_absorption": [
+    {
+      "tower_number": 2,
+      "total_units": 551,
+      "sold_units": 441,
+      "avg_price_usd": 284851.504337568,
+      "avg_ppsf": 304.62127041742286,
+      "absorption_rate_pct": 80.04
+    },
+    {
+      "tower_number": 14,
+      "total_units": 476,
+      "sold_units": 366,
+      "avg_price_usd": 334226.6657773109,
+      "avg_ppsf": 303.19609243697477,
+      "absorption_rate_pct": 76.89
+    },
+    {
+      "tower_number": 16,
+      "total_units": 390,
+      "sold_units": 296,
+      "avg_price_usd": 323077.9377948718,
+      "avg_ppsf": 302.61710256410254,
+      "absorption_rate_pct": 75.9
+    },
+    {
+      "tower_number": 10,
+      "total_units": 432,
+      "sold_units": 325,
+      "avg_price_usd": 403266.5211574074,
+      "avg_ppsf": 302.9785185185185,
+      "absorption_rate_pct": 75.23
+    },
+    {
+      "tower_number": 7,
+      "total_units": 520,
+      "sold_units": 387,
+      "avg_price_usd": 323329.13938461535,
+      "avg_ppsf": 299.8193269230769,
+      "absorption_rate_pct": 74.42
+    }
+  ],
+  "correlation_with_total_spend": {
+    "age": 0.057,
+    "units_purchased": 0.71,
+    "total_spend_usd": 1.0,
+    "avg_sale_price_usd": 0.596,
+    "avg_floor_area_sqft": 0.569,
+    "avg_price_per_sqft": 0.165,
+    "office_unit_ratio": 0.017,
+    "unique_towers_bought": 0.669,
+    "satisfaction_score": 0.049,
+    "has_loan": -0.002,
+    "is_investment_purpose": -0.014,
+    "is_company": 0.002
+  }
+}

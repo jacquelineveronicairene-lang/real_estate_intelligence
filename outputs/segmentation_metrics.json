@@ -1,0 +1,125 @@
+{
+  "features_used": [
+    "total_spend_usd",
+    "avg_sale_price_usd",
+    "units_purchased",
+    "avg_floor_area_sqft"
+  ],
+  "optimal_k": 3,
+  "k_evaluation": [
+    {
+      "k": 2,
+      "inertia": 4725.06,
+      "silhouette_score": 0.3991,
+      "davies_bouldin_index": 1.0062,
+      "calinski_harabasz_index": 1384.82
+    },
+    {
+      "k": 3,
+      "inertia": 3331.6,
+      "silhouette_score": 0.4233,
+      "davies_bouldin_index": 0.8109,
+      "calinski_harabasz_index": 1399.15
+    },
+    {
+      "k": 4,
+      "inertia": 2540.19,
+      "silhouette_score": 0.3352,
+      "davies_bouldin_index": 0.9346,
+      "calinski_harabasz_index": 1430.05
+    },
+    {
+      "k": 5,
+      "inertia": 1924.14,
+      "silhouette_score": 0.3958,
+      "davies_bouldin_index": 0.7479,
+      "calinski_harabasz_index": 1574.92
+    },
+    {
+      "k": 6,
+      "inertia": 1544.67,
+      "silhouette_score": 0.4348,
+      "davies_bouldin_index": 0.7473,
+      "calinski_harabasz_index": 1666.66
+    },
+    {
+      "k": 7,
+      "inertia": 1292.53,
+      "silhouette_score": 0.4409,
+      "davies_bouldin_index": 0.7467,
+      "calinski_harabasz_index": 1723.77
+    },
+    {
+      "k": 8,
+      "inertia": 1104.4,
+      "silhouette_score": 0.4424,
+      "davies_bouldin_index": 0.719,
+      "calinski_harabasz_index": 1776.84
+    }
+  ],
+  "pca_explained_variance_ratio": [
+    0.6164,
+    0.3696
+  ],
+  "segment_names": {
+    "0": "Premium Unit Buyers",
+    "1": "Value-Oriented Standard Buyers",
+    "2": "High-Volume Portfolio Buyers"
+  },
+  "cluster_profiles": [
+    {
+      "cluster_id": 0,
+      "total_spend_usd": 1459252.969,
+      "avg_sale_price_usd": 410425.967,
+      "units_purchased": 3.584,
+      "avg_floor_area_sqft": 1347.772,
+      "office_unit_ratio": 0.153,
+      "unique_towers_bought": 3.567,
+      "age": 55.094,
+      "has_loan": 0.366,
+      "is_investment_purpose": 0.299,
+      "satisfaction_score": 3.052,
+      "is_company": 0.055,
+      "avg_price_per_sqft": 304.373,
+      "buyer_count": 850,
+      "buyer_share_pct": 42.5,
+      "segment_name": "Premium Unit Buyers"
+    },
+    {
+      "cluster_id": 1,
+      "total_spend_usd": 1054558.979,
+      "avg_sale_price_usd": 298758.175,
+      "units_purchased": 3.541,
+      "avg_floor_area_sqft": 994.688,
+      "office_unit_ratio": 0.146,
+      "unique_towers_bought": 3.522,
+      "age": 55.5,
+      "has_loan": 0.371,
+      "is_investment_purpose": 0.312,
+      "satisfaction_score": 2.991,
+      "is_company": 0.049,
+      "avg_price_per_sqft": 301.12,
+      "buyer_count": 1101,
+      "buyer_share_pct": 55.05,
+      "segment_name": "Value-Oriented Standard Buyers"
+    },
+    {
+      "cluster_id": 2,
+      "total_spend_usd": 2435030.639,
+      "avg_sale_price_usd": 334389.566,
+      "units_purchased": 7.347,
+      "avg_floor_area_sqft": 1106.143,
+      "office_unit_ratio": 0.141,
+      "unique_towers_bought": 6.204,
+      "age": 63.271,
+      "has_loan": 0.327,
+      "is_investment_purpose": 0.347,
+      "satisfaction_score": 3.49,
+      "is_company": 0.041,
+      "avg_price_per_sqft": 301.402,
+      "buyer_count": 49,
+      "buyer_share_pct": 2.45,
+      "segment_name": "High-Volume Portfolio Buyers"
+    }
+  ]
+}
